@@ -27,7 +27,7 @@
 
 设计了几十条引物后，你需要逐条检查 Tm 是否合适、有没有发夹结构、会不会形成二聚体。网页工具一次只能查一条。BioSyn Primer Batch QC 把整个 QC 流程批量化：导入表格 → 一键分析 → 导出风险报告。
 
-> 在线单条引物快速计算请访问 [BioSyn 引物设计工具](https://biosyn-inc.com/tools/primer-design-qc) — 本工具是其桌面端批量 QC 增强版。
+> 在线单条引物快速计算请访问 [BioSyn 引物设计工具](https://biosyn-inc.com/primer-tm-calculator/) — 本工具是其桌面端批量 QC 增强版。
 
 ## 技术栈
 
@@ -53,7 +53,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/your-org/biosyn-primer-batch-qc.git
+git clone https://github.com/anleeylee/biosyn-primer-batch-qc.git
 cd biosyn-primer-batch-qc
 
 # 2. 安装依赖
@@ -102,7 +102,7 @@ CSV / XLSX / TSV 表格：
 - 无发夹结构
 - 实验特异性
 
-> 由 [BioSyn Inc.](https://biosyn-inc.com/) 开发。更多 [引物设计与 PCR QC 工具](https://biosyn-inc.com/tools/primer-design-qc) 请访问官网。
+> 由 [BioSyn Inc.](https://biosyn-inc.com/) 开发。更多 [引物设计与 PCR QC 工具](https://biosyn-inc.com/primer-tm-calculator/) 请访问官网。
 
 ## Keywords
 

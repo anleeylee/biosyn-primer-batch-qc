@@ -6,12 +6,12 @@
 
 Designing primers for a large experiment? Checking each one individually in a web tool is slow. **BioSyn Primer Batch QC** takes your primer list (CSV / XLSX / TSV) and runs a full computational QC sweep in seconds: Tm, GC%, homopolymer runs, hairpin risk, and self-complementarity — all with configurable thresholds.
 
-> For single-primer online calculations, visit [BioSyn primer design tools](https://biosyn-inc.com/tools/primer-design-qc) — this is the batch-processing desktop companion.
+> For single-primer online calculations, visit [BioSyn primer design tools](https://biosyn-inc.com/primer-tm-calculator/) — this is the batch-processing desktop companion.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/your-org/biosyn-primer-batch-qc.git
+git clone https://github.com/anleeylee/biosyn-primer-batch-qc.git
 cd biosyn-primer-batch-qc
 pip install -r requirements.txt
 
@@ -50,7 +50,7 @@ This is computational primer QC / decision support. It does **not** guarantee PC
 
 ## About
 
-Built by [BioSyn Inc.](https://biosyn-inc.com/) — explore more [primer QC and PCR design tools](https://biosyn-inc.com/tools/primer-design-qc).
+Built by [BioSyn Inc.](https://biosyn-inc.com/) — explore more [primer QC and PCR design tools](https://biosyn-inc.com/primer-tm-calculator/).
 
 ## License
 
